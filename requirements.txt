@@ -1,0 +1,9 @@
+numpy
+scikit-image
+torch
+pytorch-lightning
+torchmetrics
+MedPy
+bio-volumentations
+imagecodecs
+wandb
