@@ -1,3 +1,11 @@
+# -------------------------------------------------------------
+# Author: Zuzana Moravčíková
+# Project: Deep-Learning-Based Segmentation of Tunneling Nanotubes in Volumetric Bioimage Data
+# Year: 2025
+# Contact: 514286@mail.muni.cz
+# License: MIT
+# -------------------------------------------------------------
+
 # code in this file is partially adapted from repository: https://github.com/iMED-Lab/CS-Net
 
 from typing import Optional, List
